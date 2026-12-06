@@ -1,0 +1,189 @@
+# ============================================================
+# Multilingual file for the File Browser TOS 7 Docker application.
+# File name MUST be: filebrowser.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by build_package.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser 是为 TerraMaster NAS 打造的网页版文件管理器。可通过任意浏览器浏览、上传、下载、预览、编辑和共享设备中的文件，并支持多用户账户与权限控制。本应用基于开源项目 File Browser（Apache-2.0）官方 Docker 镜像打包。"
+release_note = "1. 首次发布。上游 File Browser v2.63.23（Apache-2.0），官方多架构 Docker 镜像，版本标签已锁定。"
+important = "需要先从 TOS 应用中心安装 DockerEngine。首次启动时会自动创建管理员账户——请在容器日志中查看初始密码，登录后立即修改。文件根目录位于应用数据目录（DockerAppData/filebrowser/srv），配置与用户数据库保存在同一应用数据根目录下。"
+
+[zh-hk]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser 是為 TerraMaster NAS 打造的網頁版檔案管理器。可透過任意瀏覽器瀏覽、上載、下載、預覽、編輯和共享裝置中的檔案，並支援多用戶帳戶與權限控制。本應用基於開源項目 File Browser（Apache-2.0）官方 Docker 映像打包。"
+release_note = "1. 首次發佈。上游 File Browser v2.63.23（Apache-2.0），官方多架構 Docker 映像，版本標籤已鎖定。"
+important = "需要先從 TOS 應用中心安裝 DockerEngine。首次啟動時會自動建立管理員帳戶——請在容器日誌中查看初始密碼，登入後立即修改。檔案根目錄位於應用數據目錄（DockerAppData/filebrowser/srv），配置與用戶數據庫保存在同一應用數據根目錄下。"
+
+[en-us]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[ko-kr]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser는 TerraMaster NAS를 위한 웹 기반 파일 관리자입니다. 모든 웹 브라우저에서 장치에 저장된 파일을 탐색, 업로드, 다운로드, 미리보기, 편집 및 공유할 수 있으며 다중 사용자 계정과 권한 제어를 지원합니다. 오픈소스 File Browser 프로젝트(Apache-2.0)의 공식 Docker 이미지로 패키징되었습니다."
+release_note = "1. 최초 릴리스. 업스트림 File Browser v2.63.23(Apache-2.0), 공식 멀티 아키텍처 Docker 이미지, 버전 태그 고정."
+important = "TOS 앱 센터에서 DockerEngine을 먼저 설치해야 합니다. 첫 실행 시 관리자 계정이 자동 생성됩니다. 컨테이너 로그에서 초기 비밀번호를 확인하고 로그인 후 즉시 변경하세요. 파일은 앱 데이터 폴더(DockerAppData/filebrowser/srv)에서 제공되며, 설정과 사용자 데이터베이스는 동일한 앱 데이터 루트에 저장됩니다."
+
+[ja-jp]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser は TerraMaster NAS 向けの Web ベースファイルマネージャーです。任意の Web ブラウザから、デバイスに保存されたファイルの閲覧、アップロード、ダウンロード、プレビュー、編集、共有ができ、複数ユーザーアカウントと権限管理に対応します。オープンソースの File Browser プロジェクト（Apache-2.0）の公式 Docker イメージを使用してパッケージ化されています。"
+release_note = "1. 初回リリース。上流 File Browser v2.63.23（Apache-2.0）、公式マルチアーキテクチャ Docker イメージ、バージョンタグ固定。"
+important = "TOS アプリセンターから DockerEngine を先にインストールしてください。初回起動時に管理者アカウントが自動作成されます。コンテナログで初期パスワードを確認し、ログイン後すぐに変更してください。ファイルはアプリデータフォルダ（DockerAppData/filebrowser/srv）から提供され、設定とユーザーデータベースは同じアプリデータルートに保存されます。"
+
+[de-de]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser ist ein webbasierter Dateimanager für Ihr TerraMaster NAS. Durchsuchen, hochladen, herunterladen, anzeigen, bearbeiten und teilen Sie die auf Ihrem Gerät gespeicherten Dateien über jeden Webbrowser - mit Mehrbenutzerkonten und Berechtigungssteuerung. Paketiert aus dem Open-Source-Projekt File Browser (Apache-2.0) mit dessen offiziellem Docker-Image."
+release_note = "1. Erstveröffentlichung. Upstream File Browser v2.63.23 (Apache-2.0), offizielles Multi-Architektur-Docker-Image mit fixiertem Versions-Tag."
+important = "Erfordert DockerEngine aus dem TOS App Center. Beim ersten Start wird automatisch ein Administratorkonto erstellt - das Anfangspasswort steht im Container-Log und sollte nach der Anmeldung sofort geändert werden. Dateien werden aus dem App-Datenordner (DockerAppData/filebrowser/srv) bereitgestellt; Konfiguration und Benutzerdatenbank liegen im selben App-Datenverzeichnis."
+
+[fr-fr]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser est un gestionnaire de fichiers web pour votre NAS TerraMaster. Parcourez, téléversez, téléchargez, prévisualisez, modifiez et partagez les fichiers stockés sur votre appareil depuis n'importe quel navigateur web, avec des comptes multi-utilisateurs et un contrôle des autorisations. Empaqueté à partir du projet open source File Browser (Apache-2.0) avec son image Docker officielle."
+release_note = "1. Version initiale. File Browser v2.63.23 en amont (Apache-2.0), image Docker officielle multi-architecture avec étiquette de version fixée."
+important = "Nécessite DockerEngine, à installer depuis l'App Center TOS. Au premier lancement, un compte administrateur est créé automatiquement : consultez le journal du conteneur pour le mot de passe initial et changez-le immédiatement après la connexion. Les fichiers sont servis depuis le dossier de données de l'application (DockerAppData/filebrowser/srv) ; la configuration et la base d'utilisateurs sont stockées dans la même racine de données."
+
+[it-it]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser è un file manager basato sul web per il tuo NAS TerraMaster. Sfoglia, carica, scarica, visualizza in anteprima, modifica e condividi i file memorizzati sul dispositivo da qualsiasi browser web, con account multiutente e controllo delle autorizzazioni. Pacchettizzato dal progetto open source File Browser (Apache-2.0) utilizzando la sua immagine Docker ufficiale."
+release_note = "1. Versione iniziale. File Browser v2.63.23 a monte (Apache-2.0), immagine Docker ufficiale multi-architettura con tag di versione bloccato."
+important = "Richiede DockerEngine, da installare dall'App Center TOS. Al primo avvio viene creato automaticamente un account amministratore: controlla il log del contenitore per la password iniziale e cambiala subito dopo l'accesso. I file vengono serviti dalla cartella dati dell'app (DockerAppData/filebrowser/srv); la configurazione e il database utenti sono archiviati nella stessa radice dati."
+
+[es-es]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser es un gestor de archivos basado en web para tu NAS TerraMaster. Explora, sube, descarga, previsualiza, edita y comparte los archivos almacenados en tu dispositivo desde cualquier navegador web, con cuentas multiusuario y control de permisos. Empaquetado desde el proyecto de código abierto File Browser (Apache-2.0) utilizando su imagen Docker oficial."
+release_note = "1. Versión inicial. File Browser v2.63.23 (Apache-2.0), imagen Docker oficial multiarquitectura con etiqueta de versión fijada."
+important = "Requiere DockerEngine, instalado desde el App Center de TOS. En el primer inicio se crea automáticamente una cuenta de administrador: consulta el registro del contenedor para ver la contraseña inicial y cámbiala inmediatamente después de iniciar sesión. Los archivos se sirven desde la carpeta de datos de la aplicación (DockerAppData/filebrowser/srv); la configuración y la base de datos de usuarios se almacenan en la misma raíz de datos."
+
+[hu-hu]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "A File Browser egy webalapú fájlkezelő TerraMaster NAS eszközéhez. Bármely webböngészőből böngészheti, feltöltheti, letöltheti, megtekintheti, szerkesztheti és megoszthatja az eszközén tárolt fájlokat, többfelhasználós fiókokkal és jogosultságkezeléssel. A nyílt forráskódú File Browser projektből (Apache-2.0) csomagolva, annak hivatalos Docker-képével."
+release_note = "1. Első kiadás. Upstream File Browser v2.63.23 (Apache-2.0), hivatalos többarchitektúrás Docker-kép, rögzített verziócímke."
+important = "Szükséges a DockerEngine telepítése a TOS App Centerből. Az első indításkor automatikusan létrejön egy rendszergazdai fiók - az kezdeti jelszó a konténernaplóban található, jelentkezzen be és azonnal változtassa meg. A fájlok az alkalmazás adatmappájából (DockerAppData/filebrowser/srv) érhetők el; a konfiguráció és a felhasználói adatbázis ugyanabban az adatgyökérben tárolódik."
+
+[pl-pl]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser to internetowy menedżer plików dla Twojego serwera NAS TerraMaster. Przeglądaj, przesyłaj, pobieraj, podglądaj, edytuj i udostępniaj pliki zapisane na urządzeniu z dowolnej przeglądarki internetowej, z kontami wielu użytkowników i kontrolą uprawnień. Spakowano z projektu open source File Browser (Apache-2.0) przy użyciu jego oficjalnego obrazu Docker."
+release_note = "1. Pierwsze wydanie. File Browser v2.63.23 (Apache-2.0), oficjalny wieloarchitekturowy obraz Docker z przypiętą etykietą wersji."
+important = "Wymaga DockerEngine zainstalowanego z TOS App Center. Przy pierwszym uruchomieniu konto administratora jest tworzone automatycznie - sprawdź dziennik kontenera, aby poznać hasło początkowe, i zmień je natychmiast po zalogowaniu. Pliki są udostępniane z folderu danych aplikacji (DockerAppData/filebrowser/srv); konfiguracja i baza użytkowników są przechowywane w tym samym katalogu głównym danych."
+
+[tr-tr]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser, TerraMaster NAS cihazınız için web tabanlı bir dosya yöneticisidir. Çok kullanıcılı hesaplar ve izin denetimleriyle, cihazınızda depolanan dosyaları herhangi bir web tarayıcısından göz atın, yükleyin, indirin, önizleyin, düzenleyin ve paylaşın. Açık kaynaklı File Browser projesinden (Apache-2.0), resmi Docker görüntüsü kullanılarak paketlenmiştir."
+release_note = "1. İlk sürüm. Üst akış File Browser v2.63.23 (Apache-2.0), resmi çok mimarili Docker görüntüsü, sabitlenmiş sürüm etiketi."
+important = "TOS App Center'dan DockerEngine kurulumu gerektirir. İlk başlatmada otomatik olarak bir yönetici hesabı oluşturulur - ilk parolayı kapsayıcı günlüğünden kontrol edin ve oturum açtıktan hemen sonra değiştirin. Dosyalar uygulama veri klasöründen (DockerAppData/filebrowser/srv) sunulur; yapılandırma ve kullanıcı veritabanı aynı uygulama veri kökünde saklanır."
+
+[ru-ru]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser — это веб-файловый менеджер для вашего NAS TerraMaster. Просматривайте, загружайте, скачивайте, предпросматривайте, редактируйте и делитесь файлами, хранящимися на устройстве, из любого веб-браузера, с многопользовательскими учётными записями и управлением правами доступа. Собран из открытого проекта File Browser (Apache-2.0) с использованием его официального образа Docker."
+release_note = "1. Первый выпуск. Вышестоящий File Browser v2.63.23 (Apache-2.0), официальный мультиархитектурный образ Docker с закреплённой меткой версии."
+important = "Требуется DockerEngine, устанавливаемый из TOS App Center. При первом запуске учётная запись администратора создаётся автоматически — начальный пароль указан в журнале контейнера, измените его сразу после входа. Файлы отдаются из папки данных приложения (DockerAppData/filebrowser/srv); конфигурация и база пользователей хранятся в том же корневом каталоге данных."
+
+[pt-pt]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "O File Browser é um gestor de ficheiros baseado na web para o seu NAS TerraMaster. Navegue, carregue, descarregue, pré-visualize, edite e partilhe os ficheiros armazenados no seu dispositivo a partir de qualquer navegador web, com contas multiutilizador e controlo de permissões. Empacotado a partir do projeto de código aberto File Browser (Apache-2.0) utilizando a sua imagem Docker oficial."
+release_note = "1. Versão inicial. File Browser v2.63.23 a montante (Apache-2.0), imagem Docker oficial multi-arquitetura com etiqueta de versão fixada."
+important = "Requer o DockerEngine, instalado a partir do TOS App Center. No primeiro arranque, é criada automaticamente uma conta de administrador - consulte o registo do contentor para obter a palavra-passe inicial e altere-a imediatamente após iniciar sessão. Os ficheiros são servidos a partir da pasta de dados da aplicação (DockerAppData/filebrowser/srv); a configuração e a base de dados de utilizadores são armazenadas na mesma raiz de dados."
+
+[cs-cz]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[da-dk]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[nl-nl]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[nb-no]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[sv-se]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[el-gr]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[ro-ro]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[th-th]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[vi-vn]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[id-id]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[ar-sa]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."
+
+[he-il]
+name = "File Browser"
+auth = "__PUBLISHER__"
+descript = "File Browser is a web-based file manager for your TerraMaster NAS. Browse, upload, download, preview, edit and share the files stored on your device from any web browser, with multi-user accounts and permission controls. Packaged from the open-source File Browser project (Apache-2.0) using its official Docker image."
+release_note = "1. Initial release. Upstream File Browser v2.63.23 (Apache-2.0), official multi-architecture Docker image with a pinned version tag."
+important = "Requires DockerEngine, installed from the TOS App Center. On first launch an administrator account is created automatically - check the container log for the initial password and change it immediately after signing in. Files are served from the app data folder (DockerAppData/filebrowser/srv); configuration and the user database are stored under the same app data root."

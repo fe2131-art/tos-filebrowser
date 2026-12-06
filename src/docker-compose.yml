@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  filebrowser:
+    image: filebrowser/filebrowser:v2.63.23
+    container_name: filebrowser
+    restart: unless-stopped
+    volumes:
+      - /Volume1/DockerAppData/filebrowser/config:/config
+      - /Volume1/DockerAppData/filebrowser/database:/database
+      - /Volume1/DockerAppData/filebrowser/srv:/srv
+    ports:
+      - "18080:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    user: "1000:1000"
+    healthcheck:
+      test: ["CMD-SHELL", "/healthcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+x-app-meta:
+  web:
+    port: 18080
+    protocol: http
