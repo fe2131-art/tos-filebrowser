@@ -1,14 +1,14 @@
 version: "3.8"
 
 services:
-  filebrowser:
+  __APP_ID__:
     image: filebrowser/filebrowser:v2.63.23
-    container_name: filebrowser
+    container_name: __APP_ID__
     restart: unless-stopped
     volumes:
-      - /Volume1/DockerAppData/filebrowser/config:/config
-      - /Volume1/DockerAppData/filebrowser/database:/database
-      - /Volume1/DockerAppData/filebrowser/srv:/srv
+      - /Volume1/DockerAppData/__APP_ID__/config:/config
+      - /Volume1/DockerAppData/__APP_ID__/database:/database
+      - /Volume1/DockerAppData/__APP_ID__/srv:/srv
     ports:
       - "18080:80"
     environment:
