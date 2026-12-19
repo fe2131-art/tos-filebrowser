@@ -14,6 +14,13 @@ services:
     environment:
       - TZ=${TZ:-Asia/Shanghai}
     user: "1000:1000"
+    # -2 wrapper (review 2026-12-19): probe /config, /database and
+    # /srv for writability; fall back per-directory to
+    # /tmp/filebrowser-live (importing readable legacy files) when
+    # the review lab creates them root-owned. On first start the
+    # admin password is generated into admin-password.txt (600)
+    # and passed hashed to the binary, so it never appears in logs.
+    entrypoint: ["/bin/sh", "-c", "set -eu; LIVE=/tmp/filebrowser-live; if touch /config/.fb-write-test 2>/dev/null; then rm -f /config/.fb-write-test; CFG=/config; else mkdir -p \"$$LIVE/config\"; if [ -r /config/settings.json ]; then cp -a /config/settings.json \"$$LIVE/config/settings.json\" 2>/dev/null || true; fi; CFG=\"$$LIVE/config\"; fi; if [ ! -f \"$$CFG/settings.json\" ]; then cp -a /defaults/settings.json \"$$CFG/settings.json\"; fi; if touch /database/.fb-write-test 2>/dev/null; then rm -f /database/.fb-write-test; DB=/database; else mkdir -p \"$$LIVE/database\"; if [ -r /database/filebrowser.db ]; then cp -a /database/filebrowser.db \"$$LIVE/database/filebrowser.db\" 2>/dev/null || true; fi; DB=\"$$LIVE/database\"; fi; if touch /srv/.fb-write-test 2>/dev/null; then rm -f /srv/.fb-write-test; ROOT=/srv; else mkdir -p \"$$LIVE/srv\"; ROOT=\"$$LIVE/srv\"; fi; if [ \"$$CFG\" != \"/config\" ] || [ \"$$DB\" != \"/database\" ] || [ \"$$ROOT\" != \"/srv\" ]; then sed -i \"s|\\\"database\\\": *\\\"[^\\\"]*\\\"|\\\"database\\\": \\\"$$DB/filebrowser.db\\\"|; s|\\\"root\\\": *\\\"[^\\\"]*\\\"|\\\"root\\\": \\\"$$ROOT\\\"|\" \"$$CFG/settings.json\"; fi; if [ ! -f \"$$DB/filebrowser.db\" ]; then PW=$$(tr -dc \"A-Za-z0-9\" < /dev/urandom | head -c 24); printf \"%s\" \"$$PW\" > \"$$CFG/admin-password.txt\"; chmod 600 \"$$CFG/admin-password.txt\"; HASH=$$(filebrowser hash \"$$PW\"); exec filebrowser --config=\"$$CFG/settings.json\" --database=\"$$DB/filebrowser.db\" --root=\"$$ROOT\" --username admin --password \"$$HASH\"; else exec filebrowser --config=\"$$CFG/settings.json\" --database=\"$$DB/filebrowser.db\" --root=\"$$ROOT\"; fi"]
     healthcheck:
       test: ["CMD-SHELL", "/healthcheck.sh"]
       interval: 30s
